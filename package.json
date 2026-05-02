@@ -1,7 +1,6 @@
 {
-  "name": "mail-agent",
+  "name": "agentmail",
   "version": "1.0.0",
-  "description": "Agent email IA avec Claude API + Netlify Functions",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0"
   }
